@@ -29,3 +29,6 @@ an interactive pixel cursor trail built using Python and Pygame. Features random
 
    python main.py
 
+## Preview
+
+![Pixel Cursor Trail](screenshots/pixel-trail.png)
