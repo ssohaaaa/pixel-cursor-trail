@@ -31,4 +31,4 @@ an interactive pixel cursor trail built using Python and Pygame. Features random
 
 ## Preview
 
-![Pixel Cursor Trail](screenshots/pixel-trail.png)
+![Pixel Cursor Trail](Screenshot%202026-12-12%20130827.png)
